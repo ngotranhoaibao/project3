@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aximo - Creative Agency</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header_container container">
+      <!-- Logo -->
+      <div class="header__left">
+        <a href="logo">
+          <img src="./Images/logo-black.png" alt="Aximo Logo" />
+        </a>
+        <nav class="header__menu">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#">Demo</a><img class="drop-down" src="./Images/icon-caret-down.svg" alt="" />
+            </li>
+            <li class="nav__item"><a href="#">About Us</a></li>
+            <li class="nav__item">
+              <a href="#">Pages</a><img class="drop-down" src="./Images/icon-caret-down.svg" alt="" />
+            </li>
+            <li class="nav__item">
+              <a href="#">Blog</a><img class="drop-down" src="./Images/icon-caret-down.svg" alt="" />
+            </li>
+            <li class="nav__item"><a href="#">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <!-- Social + Button -->
+      <div class="header__right">
+        <div class="header__socials">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <a href="#" class="btn btn--yellow1">Talk to an expert</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="hero__container">
+        <!-- Left content -->
+        <div class="hero__content">
+          <p class="hero__subtitle">
+            #1 SEO agency for fast-growing companies
+          </p>
+          <h1 class="hero__title">Provides the best ranking experience</h1>
+          <p class="hero__desc">
+            We work to improve your business visibility within search engines,
+            boost organic traffic to your website and rank for the most
+            valuable keywords.
+          </p>
+
+          <!-- Email form -->
+          <form class="hero__form">
+            <input type="email" placeholder="Enter your email address" />
+            <button type="submit" class="btn btn--yellow2">
+              Get started
+            </button>
+          </form>
+
+          <!-- Rating -->
+          <div class="hero__rating">
+            <div class="stars__rating">
+              <span class="stars"><img src="./Images/icon-trustpilot.svg" alt="" /></span>
+              <span class="stars"><img src="./Images/icon-trustpilot.svg" alt="" /></span>
+              <span class="stars"><img src="./Images/icon-trustpilot.svg" alt="" /></span>
+              <span class="stars"><img src="./Images/icon-trustpilot.svg" alt="" /></span>
+              <span class="stars"><img src="./Images/icon-trustpilot.svg" alt="" /></span>
+            </div>
+
+            <span style="font-size: 18px; font-weight: bold">4.8/5 stars based on 1K client reviews</span>
+          </div>
+        </div>
+
+        <!-- Right image -->
+        <div class="hero__image">
+          <img class="people" src="./Images/hero-img.png" alt="Team working" />
+          <img class="monitor" src="./Images/shape-purple-blue-monitor.svg" alt="Team working" />
+          <img class="star" src="./Images/shape-purple-blue-polygon-star.svg" alt="Team working" />
+        </div>
+      </div>
+    </section>
+    <section class="stats">
+      <div class="stats__container container">
+        <p class="stats__subtitle">
+          Our results speak for our ability to succeed
+        </p>
+        <ul class="stats__list">
+          <!-- Item 1 -->
+          <li class="stats__item stats__item--purple">
+            <div class="dot-number">
+              <p class="stats__dot stats__dot-1"></p>
+<span class="stats__number counter" data-count="13">13</span>+
+            </div>
+            <p class="stats__description">Years of experience</p>
+          </li>
+          <!-- Item 2 -->
+          <li class="stats__item stats__item--orange">
+            <div class="dot-number">
+              <span class="stats__dot stats__dot-2"></span>
+<span class="stats__number counter" data-count="85">85</span>%
+            </div>
+            <p class="stats__description">Average Conversion Rate</p>
+          </li>
+          <!-- Item 3 -->
+
+          <li class="stats__item stats__item--pink">
+            <div class="dot-number">
+              <span class="stats__dot stats__dot-3"></span>
+<span class="stats__number counter" data-count="65">65</span>M
+            </div>
+
+            <p class="stats__description">Traffic Generated</p>
+          </li>
+          <!-- Item 4 -->
+
+          <li class="stats__item stats__item--yellow">
+            <div class="dot-number">
+              <span class="stats__dot stats__dot-4"></span>
+<span class="stats__number counter" data-count="100">100</span>%
+            </div>
+
+            <p class="stats__description">Client satisfaction score</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="seo-section">
+      <div class="seo-section__container container">
+        <!-- Block 1: SEO quality -->
+        <div class="seo-section__item seo-section__item--quality">
+          <div class="seo-section__image-wrapper">
+            <img src="Images/content-img-1.png" alt="SEO Team" class="seo-section__image" />
+          </div>
+          <div class="seo-section__content">
+            <h2 class="seo-section__title">
+              We strive for the best SEO quality
+            </h2>
+            <p class="seo-section__description">
+              We are a leading SEO company dedicated to helping brand grow
+              their online presence & achieve higher search engine rankings
+              and improve digital performance.
+            </p>
+            <p class="seo-section__description seo-section__description-2">
+              Whether you're a small local business or a global brand, we
+              tailor our SEO services to meet your unique needs & goals.
+            </p>
+            <button class="btn seo-section__button">Explore more</button>
+          </div>
+        </div>
+
+        <!-- Block 2: Custom SEO -->
+        <div class="seo-section__item seo-section__item--custom">
+          <div class="seo-section__content-2">
+            <h2 class="seo-section__title">
+              Increase revenue with custom SEO
+            </h2>
+            <p class="seo-section__description seo-section__description-3">
+              Our SEO agency will help you reach new audiences, increase your
+              website performance, and accelerate your reputation.
+            </p>
+            <ul class="seo-section__list">
+              <li class="seo-section__list-item">
+                <span class="seo-section__icon"><img src="./Images/icon-yellow-badge-check-mark.svg" alt="" /></span>
+                On-page optimizing your web pages to improve rankings
+              </li>
+              <li class="seo-section__list-item">
+                <span class="seo-section__icon"><img src="./Images/icon-yellow-badge-check-mark.svg" alt="" /></span>
+                Keyword research to identify relevant search and phrases
+              </li>
+              <li class="seo-section__list-item">
+                <span class="seo-section__icon"><img src="./Images/icon-yellow-badge-check-mark.svg" alt="" /></span>
+                Continuously monitor search engine algorithm changes
+              </li>
+            </ul>
+          </div>
+          <div class="seo-section__image-wrapper-2">
+            <img src="Images/content-img-2.png" alt="SEO Performance Graph" class="seo-section__image-2" />
+            <span class="seo-section__decor seo-section__decor--lines"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="services">
+      <div class="services__container container">
+        <!-- Title -->
+        <div class="services__title">
+          <h2>
+            Our professional <br />
+            SEO services for you
+          </h2>
+        </div>
+        <!-- Grid -->
+        <div class="services__grid">
+          <!-- Service Item 1 -->
+          <div class="services__item services__item--purple">
+            <div class="services__icon">
+              <img src="Images/th-3-service-icon-1.svg" alt="On-Page SEO icon" />
+            </div>
+            <div class="services__information">
+              <h3 class="services__item-title">On-Page SEO</h3>
+              <p class="services__item-description">
+                On-page SEO aims to improve users website content and
+                structure to improve its ranking on search engine results
+                pages.
+              </p>
+              <div class="abcdefg"><img src="./Images/icon-black-normal-arrow-right.svg" alt="" />
+                <img src="./Images/icon-black-normal-arrow-right.svg" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Item 2 -->
+          <div class="services__item services__item--orange">
+            <div class="services__icon">
+              <img src="Images/th-3-service-icon-2.svg" alt="Technical SEO icon" />
+            </div>
+            <div class="services__information">
+              <h3 class="services__item-title">Technical SEO</h3>
+              <p class="services__item-description">
+                Technical SEO helps search engines crawl & index a site more
+                effectively. Its performance and accessibility to search
+                engines.
+              </p>
+              <div class="abcdefg"><img src="./Images/icon-black-normal-arrow-right.svg" alt="" />
+                <img src="./Images/icon-black-normal-arrow-right.svg" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Item 3 -->
+          <div class="services__item services__item--pink">
+            <div class="services__icon">
+              <img src="Images/th-3-service-icon-3.svg" alt="Keyword Research icon" />
+            </div>
+            <div class="services__information">
+              <h3 class="services__item-title">Keyword Research</h3>
+              <p class="services__item-description">
+                We perform keyword research to identify the most relevant and
+                high-traffic keywords and phrases for a client's industry.
+              </p>
+              <div class="abcdefg"><img src="./Images/icon-black-normal-arrow-right.svg" alt="" />
+                <img src="./Images/icon-black-normal-arrow-right.svg" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Item 4 -->
+          <div class="services__item services__item--yellow">
+            <div class="services__icon">
+              <img src="Images/th-3-service-icon-4.svg" alt="Content Creation icon" />
+            </div>
+            <div class="services__information">
+              <h3 class="services__item-title">Content Creation</h3>
+              <p class="services__item-description">
+                Content can take many forms, including blog posts, articles,
+                videos, infographics & high-quality and informative content.
+              </p>
+              <div class="abcdefg"><img src="./Images/icon-black-normal-arrow-right.svg" alt="" />
+                <img src="./Images/icon-black-normal-arrow-right.svg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative Shape -->
+      <div class="services__decor services__decor--shape">
+        <img src="Images/shape-purple-blue-polygon-star.svg" alt="" />
+      </div>
+    </section>
+    <!-- Steps -->
+    <section class="steps">
+      <div class="steps__container container">
+        <div class="steps__image-wrapper">
+          <img src="Images/content-img-3.png" alt="Team working on SEO plan" class="steps__image" />
+        </div>
+        <div class="steps__content">
+          <h2 class="steps__title">
+            <strong>Our simplified & impactful steps</strong>
+          </h2>
+          <p class="steps__description">
+            We will work to understand more about user's business and goals &
+            create a simple step-by-step SEO plan to help them.
+          </p>
+          <ul class="steps__list">
+            <li class="steps__item steps__item--active">
+              <span class="steps__number">1</span>
+              <button class="steps__text">
+                Keyword Research and On-Page Optimization
+              </button>
+              <div class="steps__subtext">
+                <p>
+                  Our vision is describe your long-term vision or goals. We're
+                  committed to explain how your company plans.
+                </p>
+              </div>
+            </li>
+
+            <li class="steps__item">
+              <span class="steps__number">2</span>
+              <button class="steps__text">
+                Off-Page SEO and Link Building
+              </button>
+            </li>
+            <li class="steps__item">
+              <span class="steps__number">3</span>
+              <button class="steps__text">
+                Keyword Research and On-Page Optimization
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="team">
+      <div class="team__container container">
+        <!-- Header -->
+        <div class="team__header">
+          <h2 class="team__title">We're a team of professionals</h2>
+          <a href="#" class="btn team__button">Meet our team</a>
+        </div>
+        <!-- List of members -->
+        <div class="team__list">
+          <!-- Member 1 -->
+          <div class="team__member">
+            <div class="team__member-image">
+              <img src="./Images/team-img-1.jpg" alt="Adrew Smith">
+            </div>
+            <div class="team__member-info">
+              <h3 class="team__member-name">Adrew Smith</h3>
+              <p class="team__member-role">Senior SEO Manager</p>
+            </div>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="team__member">
+            <div class="team__member-image">
+              <img src="./Images/team-img-2.jpg" alt="Jones Jack">
+            </div>
+            <div class="team__member-info">
+              <h3 class="team__member-name">Jones Jack</h3>
+              <p class="team__member-role">Strategy Director</p>
+            </div>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="team__member">
+            <div class="team__member-image">
+              <img src="./Images/team-img-3.jpg" alt="Marsal Straw">
+            </div>
+            <div class="team__member-info">
+              <h3 class="team__member-name">Marsal Straw</h3>
+              <p class="team__member-role">SEO Content Writer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="faq">
+      <div class="faq__container container">
+        <!-- Header -->
+        <div class="faq__header">
+          <h2 class="faq__title">We make sure to<br>answer all questions</h2>
+        </div>
+
+        <!-- FAQ List -->
+        <ul class="faq__list">
+          <!-- Item 1 (active) -->
+          <li class="faq__item faq__item--active">
+            <div class="accordion-header">
+              <button class="faq__question">
+                What is SEO?
+              </button>
+              <div class="faq__icon"><img src="./Images/icon-black-cheveron-down.svg" alt="icon-black-cheveron-down">
+              </div>
+            </div>
+            <div class="faq__answer">
+              SEO, or Search Engine Optimization, is a set of strategies and techniques aimed at improving a website's
+              visibility in search engine results pages (SERPs) to increase organic (non-paid) traffic.
+            </div>
+
+          </li>
+
+          <!-- Item 2 -->
+          <li class="faq__item faq__item-2">
+            <div class="accordion-header">
+              <button class="faq__question">
+                Why is SEO important for my website?
+              </button>
+              <div class="faq__icon"><img src="./Images/icon-black-cheveron-down.svg" alt="icon-black-cheveron-down">
+              </div>
+
+
+            </div>
+            <div class="faq__answer">
+            </div>
+
+          </li>
+
+          <!-- Item 3 -->
+          <li class="faq__item faq__item-2">
+            <div class="accordion-header">
+              <button class="faq__question">
+                How can I improve my website's load speed for SEO?
+              </button>
+              <div class="faq__icon"><img src="./Images/icon-black-cheveron-down.svg" alt="icon-black-cheveron-down">
+              </div>
+
+
+            </div>
+            <div class="faq__answer"></div>
+
+          </li>
+
+          <!-- Item 4 -->
+          <li class="faq__item faq__item-2">
+            <div class="accordion-header">
+              <button class="faq__question">
+                How can I track the success of my SEO efforts?
+              </button>
+              <div class="faq__icon"><img src="./Images/icon-black-cheveron-down.svg" alt="icon-black-cheveron-down">
+              </div>
+
+            </div>
+            <div class="faq__answer"></div>
+
+
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Highlight -->
+    <section class="highlight">
+      <div class="highlight__container ">
+        <div class="highlight__content--left">
+          <div class="highlight__content--top">
+            <p class="highlight__subtitle">
+              Want to boost your business with our SEO expertise?
+            </p>
+            <p class="highlight__description">
+              Experienced SEO experts proven strategies & innovative
+              techniques to increase your website's visibility,
+              drive organic traffic, and improve your digital
+              performance and grow your online reach.
+            </p>
+          </div>
+          <div class="highlight__content--footer">
+            <h4 class="footer__subtitle">
+              Contact us directly:
+            </h4>
+            <ul class="round__list">
+              <li class="round">
+                <div class="round-yellow">
+                  <img src="./Images/icon-black-phone.svg" alt="">
+                </div>
+                <a href="">+088-234-6849</a>
+              </li>
+              <li class="round">
+                <div class="round-yellow">
+                </div>
+                <a href="">example@gmail.com</a>
+              </li>
+              <li class="round">
+                <div class="round-yellow">
+                  <img src="./Images/icon-black-location-marker.svg" alt="">
+                </div>
+                <a href="">
+                  Haward Street,10203 USA
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3 class="contact-card__title">Send us a message</h3>
+          <p class="contact-card__desc">
+            Fill out the form and our expert will get back to you with a free analysis and proposal
+          </p>
+          <form class="contact-card__form">
+            <input type="text" placeholder="Enter full name" required>
+            <input type="email" placeholder="Enter email address" required>
+            <textarea placeholder="Write us your questions"></textarea>
+            <button type="submit" class=" btn-submit-2">Submit now</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__logo-section">
+        <a href="#" class="footer__logo-link">
+          <img src="./Images/footer-img.png" alt="Aximo Logo" class="footer__logo-img" />
+        </a>
+      </div>
+
+      <div class="footer__main-content">
+        <div class="footer__copyright">
+          <p class="footer__copyright-text">
+            &copy; Copyright 2025, All Rights Reserved by Aximo
+          </p>
+        </div>
+
+        <nav class="footer__nav">
+          <ul class="footer__nav-list">
+            <li class="footer__nav-item">
+              <a href="#" class="footer__nav-link">Home</a>
+            </li>
+            <li class="footer__nav-item">
+              <a href="#" class="footer__nav-link">About Us</a>
+            </li>
+            <li class="footer__nav-item">
+              <a href="#" class="footer__nav-link">Services</a>
+            </li>
+            <li class="footer__nav-item">
+              <a href="#" class="footer__nav-link">Projects</a>
+            </li>
+            <li class="footer__nav-item">
+              <a href="#" class="footer__nav-link">Pages</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+  <script>
+  $(document).ready(function(){
+    $('.counter').counterUp({
+      delay: 10,  // thời gian giữa mỗi lần tăng
+      time: 2000  // tổng thời gian đếm
+    });
+  });
+</script>
+
+</body>
+
+</html>
